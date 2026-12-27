@@ -2,7 +2,7 @@
     "name": "mirtayna/registeredfor",
     "type": "phpbb-extension",
     "description": "Заменяет 'Зарегистрирован' на стаж пользователя в мини-профиле темы, ЛС и профиле. Производное от rxu/registeredfor.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "time": "2026-12-26",
     "license": "GPL-2.0-only",
     "authors": [
