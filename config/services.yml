@@ -1,0 +1,11 @@
+services:
+    mirtayna.registeredfor.listener:
+        class: mirtayna\registeredfor\event\main_listener
+        arguments:
+            - '@config'
+            - '@language'
+            - '@request'
+            - '@template'
+            - '@user'
+        tags:
+            - { name: event.listener }

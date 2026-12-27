@@ -1,0 +1,36 @@
+<!-- INCLUDE overall_header.html -->
+
+<a id="maincontent"></a>
+
+<h1>{L_ACP_MIRTAYNA_RF_TITLE}</h1>
+<p>{L_ACP_MIRTAYNA_RF_EXPLAIN}</p>
+
+<form id="acp_registeredfor" method="post" action="{U_ACTION}">
+
+	<fieldset>
+		<legend>{L_ACP_MIRTAYNA_RF_SETTINGS}</legend>
+
+		<dl>
+			<dt><label for="rf_mode0">{L_ACP_MIRTAYNA_RF_MODE}{L_COLON}</label><br /><span>{L_ACP_MIRTAYNA_RF_MODE_EXPLAIN}</span></dt>
+			<dd>
+				<label><input type="radio" class="radio" name="mode" value="0" id="rf_mode0"<!-- IF not RF_MODE --> checked="checked"<!-- ENDIF --> /> {L_ACP_MIRTAYNA_RF_MODE_DETAILED}</label>
+				<label><input type="radio" class="radio" name="mode" value="1" id="rf_mode1"<!-- IF RF_MODE --> checked="checked"<!-- ENDIF --> /> {L_ACP_MIRTAYNA_RF_MODE_DAYS}</label>
+			</dd>
+		</dl>
+
+		<dl>
+			<dt><label for="rf_memberlist">{L_ACP_MIRTAYNA_RF_MEMBERLIST}{L_COLON}</label><br /><span>{L_ACP_MIRTAYNA_RF_MEMBERLIST_EXPLAIN}</span></dt>
+			<dd>
+				<label><input type="checkbox" class="checkbox" name="memberlist" value="1" id="rf_memberlist"<!-- IF RF_MEMBERLIST --> checked="checked"<!-- ENDIF --> /> {L_ACP_MIRTAYNA_RF_MEMBERLIST_YES}</label>
+			</dd>
+		</dl>
+
+		<p class="submit-buttons">
+			<input class="button1" type="submit" id="submit" name="submit" value="{L_SUBMIT}" />&nbsp;
+			<input class="button2" type="reset" id="reset" name="reset" value="{L_RESET}" />
+		</p>
+		{S_FORM_TOKEN}
+	</fieldset>
+</form>
+
+<!-- INCLUDE overall_footer.html -->
