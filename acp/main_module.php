@@ -20,7 +20,7 @@ class main_module
 		/** @var \phpbb\language\language $language */
 		$language = $phpbb_container->get('language');
 
-		$language->add_lang('acp_registeredfor', 'mirtayna/registeredfor');
+		$language->add_lang('info_acp_registeredfor', 'mirtayna/registeredfor');
 
 		$this->tpl_name = 'acp_registeredfor';
 		$this->page_title = $language->lang('ACP_MIRTAYNA_RF_TITLE');
